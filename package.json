@@ -1,13 +1,13 @@
 {
   "name": "playwright-cli-select",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Playwright interactive cli prompts to select and run specs, tests or tags",
   "main": "index.js",
   "bin": {
     "playwright-cli-select": "index.js"
   },
   "scripts": {
-    "test": "jest ./jest --verbose"
+    "test": "node --test --test-reporter=spec test/cli.test.js"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
@@ -21,10 +21,8 @@
   "author": "Dennis Bergevin",
   "license": "MIT",
   "devDependencies": {
-    "@playwright/test": "1.63.0",
-    "@types/node": "22.13.1",
-    "cli-testing-library": "2.0.2",
-    "jest": "30.5.1"
+    "@playwright/test": "1.65.0",
+    "@types/node": "22.13.1"
   },
   "dependencies": {
     "fuse.js": "7.5.0",
